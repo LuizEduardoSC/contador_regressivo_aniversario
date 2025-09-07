@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festa de Aniversário do Eduardo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles/main.scss">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <img class="hero__logo" src="./images/cake-5429757.svg" alt="Bolo de Aniversário">
+            <p class="hero__text">
+                A contagem regressiva para a festa começa em <span id="contador"></span>
+            </p>
+            <div class="infos-bar">
+                <ul class="infos-bar__infos">
+                    <li class="infos-bar__infos__item">
+                        <b>Localização</b>
+                        Jardim Aquarius - São José dos Campos - São Paulo
+                    </li>
+                    <li class="infos-bar__infos__item">
+                        <b>Preço</b>
+                        Entrada gratuita
+                    </li>
+                    <li class="infos-bar__infos__item">
+                        <b>Quando</b>
+                        15/02/2026 às 19:00hs
+                    </li>
+                </ul>
+                <a class="button button--primary" href="">Saiba mais</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="event event--music">
+        <div class="container" data-aos="fade-right">
+            <div class="event__details">
+                <h2 class="event__details__title">Música ao Vivo</h2>
+                <p class="event__details__description">
+                    Prepare-se para curtir uma noite com banda ao vivo tocando seus hits favoritos!
+                </p>
+            </div>
+            <img class="event__image" src="./images/audience-1853662_1280.jpg" alt="Música ao Vivo">
+        </div>        
+    </section>
+
+    <section class="event event--food event--image-left">
+        <div class="container" data-aos="fade-left">
+            <div class="event__details">
+                <h2 class="event__details__title">Comidas & Bebidas</h2>
+                <p class="event__details__description">
+                    Um cardápio delicioso com salgadinhos, docinhos, bolo e bebidas para todos os gostos. Prepare-se para se deliciar!
+                </p>
+            </div>
+            <img class="event__image" src="./images/cake-1227842_1280.jpg" alt="Comidas & Bebidas">
+        </div>
+    </section>
+
+    <section class="event event--games">
+        <div class="container" data-aos="fade-right">
+            <div class="event__details">
+                <h2 class="event__details__title">Jogos e Dinâmicas</h2>
+                <p class="event__details__description">
+                    Diversão garantida com brincadeiras interativas, desafios em grupo e prêmios surpresa. Traga sua energia!
+                </p>
+            </div>
+            <img class="event__image" src="./images/game-console-6603120_1280.jpg" alt="Jogos e Dinâmicas">
+        </div>
+    </section>
+    
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="./scripts/main.js"></script>
+    
+</body>
+</html>
